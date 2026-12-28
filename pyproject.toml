@@ -15,7 +15,7 @@ authors = [
 dependencies = [
   "anyio",
   "httpx",
-  "mcp[cli]",
+  "mcp[cli]>=1,<2",
   "packaging>=24",
   "PySide6>=6.6",
   "qasync>=0.27",
