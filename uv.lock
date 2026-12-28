@@ -877,10 +877,10 @@ requires-dist = [
     { name = "langgraph", marker = "extra == 'deepseek'" },
     { name = "langgraph", marker = "extra == 'google'" },
     { name = "langgraph", marker = "extra == 'langchain'" },
-    { name = "mcp", extras = ["cli"] },
+    { name = "mcp", extras = ["cli"], specifier = ">=1,<2" },
     { name = "openai-agents", marker = "extra == 'openai'" },
-    { name = "packaging", specifier = ">=24" },
     { name = "openai-codex", marker = "extra == 'codex'", git = "https://github.com/openai/codex.git?subdirectory=sdk%2Fpython&rev=bdd282f3bbd55df3a869a5438519cd948c134d4d" },
+    { name = "packaging", specifier = ">=24" },
     { name = "pdfminer-six", marker = "extra == 'pdf'" },
     { name = "pydantic-settings" },
     { name = "pyside6", specifier = ">=6.6" },
@@ -2024,8 +2024,8 @@ name = "uvicorn"
 version = "0.42.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "click", marker = "sys_platform != 'emscripten'" },
-    { name = "h11", marker = "sys_platform != 'emscripten'" },
+    { name = "click" },
+    { name = "h11" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/e3/ad/4a96c425be6fb67e0621e62d86c402b4a17ab2be7f7c055d9bd2f638b9e2/uvicorn-0.42.0.tar.gz", hash = "sha256:9b1f190ce15a2dd22e7758651d9b6d12df09a13d51ba5bf4fc33c383a48e1775", size = 85393, upload-time = "2026-03-16T06:19:50.077Z" }
 wheels = [
